@@ -44,4 +44,16 @@ The dashboard transforms library data into meaningful visualizations to help und
 - Unknown is the largest category in the books-by-author visual.
 - The dashboard allows comparisons across authors and subjects.
 
-## 📷
+## 📷dashboard overview screenshort
+
+## 📷 Dashboard Preview
+
+![Project Gutenberg Dashboard](gutenberg.png)
+
+
+🚀 Project Outcome
+
+This project demonstrates the use of Power BI to explore digital library data, create interactive dashboards, summarize key metrics, and communicate insights through visual analytics.
+
+Project Category: Data Analytics & Business Intelligence
+Tool: Microsoft Power BI
