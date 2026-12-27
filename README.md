@@ -44,7 +44,7 @@ The dashboard transforms library data into meaningful visualizations to help und
 - Unknown is the largest category in the books-by-author visual.
 - The dashboard allows comparisons across authors and subjects.
 
-## 📷dashboard overview screenshort
+## 📷dashboard overview screenshot
 
 ## 📷 Dashboard Preview
 
